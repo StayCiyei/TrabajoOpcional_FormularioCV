@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Enviar Currículum Vitae</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <form class="cv-container">
+        
+        <header class="cv-header">
+            <h1>CURRICULUM VITAE</h1>
+            <div class="foto">
+                <label for="foto">FOTO</label>
+                <input type="file" id="foto" accept="image/*">
+            </div>
+        </header>
+
+        <section>
+            <h2>Datos Personales</h2>
+
+            <div class="grid">
+                <div>
+                    <label>Apellidos</label>
+                    <input type="text" required>
+                </div>
+
+                <div>
+                    <label>Nombre</label>
+                    <input type="text" required>
+                </div>
+
+                <div>
+                    <label>DNI</label>
+                    <input type="text" maxlength="8" required>
+                </div>
+
+                <div>
+                    <label>Lugar de Nacimiento</label>
+                    <input type="text">
+                </div>
+
+                <div>
+                    <label>Fecha de Nacimiento</label>
+                    <input type="date">
+                </div>
+
+                <div>
+                    <label>Provincia</label>
+                    <input type="text">
+                </div>
+
+                <div>
+                    <label>Dirección</label>
+                    <input type="text">
+                </div>
+
+                <div>
+                    <label>Localidad</label>
+                    <input type="text">
+                </div>
+
+                <div>
+                    <label>Teléfono</label>
+                    <input type="tel">
+                </div>
+
+                <div>
+                    <label>Teléfono Móvil</label>
+                    <input type="tel">
+                </div>
+
+                <div class="full">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Formación y Estudios</h2>
+
+            <label>Titulación</label>
+            <input type="text">
+
+            <label>Idiomas</label>
+            <input type="text">
+
+            <label>Conocimientos Informáticos</label>
+            <textarea rows="3"></textarea>
+
+            <label>Cursos y Seminarios</label>
+            <textarea rows="3"></textarea>
+        </section>
+
+        <section>
+            <h2>Experiencia Profesional</h2>
+
+            <label>Empresa</label>
+            <input type="text">
+
+            <label>Fecha</label>
+            <input type="text">
+
+            <label>Puesto / Actividad desarrollada</label>
+            <textarea rows="4"></textarea>
+        </section>
+
+        <section>
+            <h2>Datos Complementarios</h2>
+            <textarea rows="4"></textarea>
+        </section>
+
+        <footer class="cv-footer">
+            <p>
+                Todo lo expuesto anteriormente podrá ser acreditado en caso de solicitud.
+            </p>
+
+            <div class="firma">
+                <label>Lugar y Fecha</label>
+                <input type="text">
+            </div>
+
+            <button type="submit">Enviar Currículum</button>
+        </footer>
+
+    </form>
+
+</body>
+</html>
+
